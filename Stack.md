@@ -2,10 +2,11 @@ Stacks are
 * Last In First Out data structure (LIFO)
 
 ## Big O performance
-| Command | Time Complexity | Space Complexity
+
+| Operation | Time Complexity | Space Complexity
 | --- | --- | --- |
-| git status | List all new or modified files | |
-| git diff | Show file differences that haven't been staged |  |
+| Add | **Average:** O(1) **Worst:** O(1) | **Worst:** O(n) |
+| Delete | Show file differences that haven't been staged |  |
 
 -----------------------------------------------------
 	    |   Time Complexity |  Space Complexity |
