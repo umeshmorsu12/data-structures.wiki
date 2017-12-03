@@ -5,7 +5,7 @@ Stacks are
 
 | Operation | Time Complexity | Space Complexity
 | --- | --- | --- |
-| Add | **Average:** O(1) **Worst:** O(1) | **Worst:** O(n) |
+| Add | **Average:** O(1)    **Worst:** O(1) | **Worst:** O(n) |
 | Delete | Show file differences that haven't been staged |  |
 
 -----------------------------------------------------
