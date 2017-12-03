@@ -13,8 +13,8 @@ Stacks are
 ## Implementation
 
 Java based implementations are found here
-Array based
-LinkedList based
+* [Array Based](https://github.com/umeshmorsu12/data-structures/blob/master/src/com/morsu/datastructures/StackArrayBased.java)
+* [LinkedList Based](https://github.com/umeshmorsu12/data-structures/blob/master/src/com/morsu/datastructures/Stack.java)
 
 ## Psudocode
 ### Array Based
