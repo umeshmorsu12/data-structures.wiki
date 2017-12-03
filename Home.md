@@ -7,6 +7,6 @@
 * Selection Sort
 
 ## Data Structures
-* Linked List
+* [Singly LinkedList](https://github.com/umeshmorsu12/data-structures/wiki/Singly-LinkedList)
 * [Stack](https://github.com/umeshmorsu12/data-structures/wiki/Stack)
 * Queue
