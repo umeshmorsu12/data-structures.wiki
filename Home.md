@@ -8,5 +8,5 @@
 
 ## Data Structures
 * Linked List
-* Stack
+* [Stack](https://github.com/umeshmorsu12/data-structures/wiki/Stack)
 * Queue
